@@ -38,3 +38,5 @@ if __name__ == "__main__":
 
     for s in manager.list_students():
         print(s)
+
+# Added search feature for PR demo
